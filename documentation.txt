@@ -1,0 +1,8 @@
+1. cloned the repo from github
+2. created backend folder
+3. "npm init -y" (init node js application and it is created as package.json in backend folder, 1st file)
+4. "npm i express" (created node_modules folder and package_lock.json)
+5. created a file in backend app.js and wrote commands for testing if app is running
+6. crete file server.js
+7. "npm i dotenv cors" to install dotenv package and setup cors
+8. 
